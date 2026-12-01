@@ -1,6 +1,6 @@
 {
   "equipo": "928399",
-  "actualizado": "2026-11-23T08:18:24.547Z",
+  "actualizado": "2026-12-01T07:26:15.338Z",
   "formato": "[fecha,rival,esLocal,terminado,golesPropio,golesRival,hora,jornada]",
   "campoEnColumna9": "el elemento 9 de cada fila (índice 8) es el campo según SofaScore; vacío si no lo trae",
   "partidos": [
@@ -85,10 +85,10 @@
       "2026-11-29",
       "Loeches",
       0,
-      0,
-      null,
-      null,
-      "09:30",
+      1,
+      6,
+      3,
+      "09:00",
       9,
       "Campo de Fútbol Municipal Loeches"
     ],
@@ -113,50 +113,6 @@
       "09:00",
       12,
       "Campo de Fútbol Municipal Danganzo"
-    ],
-    [
-      "2027-04-04",
-      "AD Konnico",
-      0,
-      0,
-      null,
-      null,
-      "09:00",
-      1,
-      ""
-    ],
-    [
-      "2027-04-18",
-      "Huracán Henares",
-      1,
-      0,
-      null,
-      null,
-      "10:00",
-      3,
-      ""
-    ],
-    [
-      "2027-05-16",
-      "Celtic Torrejón CF",
-      0,
-      0,
-      null,
-      null,
-      "09:00",
-      6,
-      ""
-    ],
-    [
-      "2027-05-23",
-      "Selección Bulgaria Alcalá",
-      1,
-      0,
-      null,
-      null,
-      "10:00",
-      7,
-      ""
     ]
   ]
 }
