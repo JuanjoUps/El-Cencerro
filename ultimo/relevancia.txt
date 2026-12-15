@@ -1,18 +1,20 @@
-📊 Relevancia · Cencerro Nº 4
+📊 Relevancia · Cencerro Nº 5
 
-🥇 Senior: 8  ← PORTADA
-     Sube en la tabla +2 · Victoria +2 · × 1.00 categoría · Foto +2 · Crónica +2
-🥈 Benjamín A: 5.7
-     Victoria +2 · × 0.85 categoría · Foto +2 · Crónica +2
-🥉 Veterano: 5.6
-     Victoria +2 · Hat-trick +2 · × 0.90 categoría · Foto +2
-▫️ Benjamín B: 5.4
-     Sube en la tabla +2 · Victoria +2 · × 0.85 categoría · Foto +2
-▫️ Cadete: 4.6
-     Victoria +2 · Racha +1 · × 0.85 categoría · Crónica +2
-▫️ Alevín: 3.4
-     Sube en la tabla +2 · Victoria +2 · × 0.85 categoría
-▫️ Femenino: 0
-     × 0.95 categoría
-▫️ Infantil: -1
-     × 0.85 categoría · Crónica +2 · Portada la semana pasada −3
+🥇 Senior: 7  ← PORTADA
+     Sube en la tabla +2 · Victoria +2 · Hat-trick +2 · × 1.00 categoría · Foto +2 · Crónica +2 · Portada la semana pasada −3
+🥈 Femenino: 5.7
+     Sube en la tabla +2 · Victoria +2 · Hat-trick +2 · × 0.95 categoría
+🥉 Cadete: 4
+     × 0.85 categoría · Foto +2 · Crónica +2
+▫️ Infantil: 4
+     × 0.85 categoría · Foto +2 · Crónica +2
+▫️ Benjamín A: 1.7
+     Empate +1 · Racha +1 · × 0.85 categoría
+▫️ Alevín: 1.7
+     Empate +1 · Racha +1 · × 0.85 categoría
+▫️ Prebenjamín: 0
+     × 0.85 categoría
+▫️ Benjamín B: 0
+     × 0.85 categoría
+▫️ Benjamín A: 0
+     × 0.85 categoría
